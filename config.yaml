@@ -1,0 +1,23 @@
+project_name: vit-bird-classifier
+data_dir: dataset
+train_dir: dataset/train
+val_dir: dataset/val
+output_dir: outputs
+checkpoint_dir: outputs/checkpoints
+metrics_dir: outputs/metrics
+class_map_path: outputs/class_indices.json
+
+model_name: vit_small_patch16_224
+image_size: 224
+batch_size: 16
+epochs: 20
+lr: 0.0003
+weight_decay: 0.0001
+num_workers: 2
+seed: 42
+freeze_backbone: false
+
+device: auto
+use_amp: true
+log_interval: 20
+save_best_only: true
